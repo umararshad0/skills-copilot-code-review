@@ -1,12 +1,19 @@
 # GitHub Copilot Code Review
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+<img src="https://octodex.github.com/images/jetpacktocat.png" align="right" height="200px" />
 
-Hey umararshad0!
+Congratulations, you've completed this exercise! You're ready to review contributions from your fellow teachers.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+This exercise demonstrated a complete GitHub Copilot code review workflow:
 
-Remember, it's self-paced so feel free to take a break! ☕️
+- Requested Copilot code reviews locally and for pull requests.
+- Created repository-wide and path-specific custom instructions.
+- Configured a branch ruleset to require pull requests and automatically request Copilot reviews.
+- Merged the announcement banner and completed the final exercise review.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/umararshad0/skills-copilot-code-review/issues/1)
+## Next Steps
+
+- [Expand your team with Copilot coding agent](https://github.com/skills/expand-your-team-with-copilot)
+- [Customize your GitHub Copilot experience](https://github.com/skills/customize-your-github-copilot-experience)
+- [Explore AI in Actions](https://github.com/skills/ai-in-actions)
 
